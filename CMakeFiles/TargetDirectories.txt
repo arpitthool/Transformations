@@ -1,0 +1,3 @@
+/home/arpit/dev/cpp/vector-transform/build/CMakeFiles/main.dir
+/home/arpit/dev/cpp/vector-transform/build/CMakeFiles/edit_cache.dir
+/home/arpit/dev/cpp/vector-transform/build/CMakeFiles/rebuild_cache.dir
